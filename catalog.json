@@ -34,12 +34,20 @@
       "iconUrl": "https://raw.githubusercontent.com/nawidzed/wlaunch-catalog/main/icons/zoundw.png",
       "iconPath": "icons/zoundw.png",
       "githubRepo": "nawidzed/zoundw",
-      "version": "0.1.0",
+      "version": "1.0.0",
       "prerelease": false,
-      "lastUpdated": "2026-12-02T18:02:02.204553+00:00",
+      "lastUpdated": "2026-12-02T18:24:49.990774+00:00",
       "launchExe": "ZoundW.exe",
       "installSubdir": "ZoundW",
-      "installers": {}
+      "installers": {
+        "exe": {
+          "url": "https://github.com/nawidzed/zoundw/releases/download/v1.0.0/ZoundW_Setup.exe",
+          "sha256": "cc961499162a66b5029c1bf2ae6258a6d868ae718b0daa5963ba0d6b4c336cf0",
+          "size": 13024256,
+          "silentArgs": "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART",
+          "filename": "ZoundW_Setup.exe"
+        }
+      }
     }
   ]
 }
