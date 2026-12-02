@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "suite": {
+    "brandName": "WlaunCh",
+    "subtitle": "APP SUITE",
+    "defaultBy": "BY NAWIDZED",
+    "website": "https://github.com/nawidzed",
+    "discord": "",
+    "github": "https://github.com/nawidzed/wlaunch-catalog",
+    "socials": {
+      "x": "",
+      "instagram": "",
+      "linkedin": "",
+      "youtube": "",
+      "tiktok": ""
+    }
+  },
+  "launcher": {
+    "latestVersion": "0.1.0",
+    "prereleaseVersion": null,
+    "releaseRepo": "nawidzed/wlaunch-catalog",
+    "tag": "launcher-v0.1.0",
+    "changelogUrl": "https://github.com/nawidzed/wlaunch-catalog/releases",
+    "publishedAt": "2026-12-02T17:45:00Z",
+    "assets": {}
+  },
+  "apps": []
+}
